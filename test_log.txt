@@ -1,0 +1,11 @@
+test_ai_full_games (test_game.GameTests.test_ai_full_games) ... ok
+test_ai_takes_last_box (test_game.GameTests.test_ai_takes_last_box) ... ok
+test_board (test_game.GameTests.test_board) ... ok
+test_capture_extra_turn (test_game.GameTests.test_capture_extra_turn) ... ok
+test_double_box (test_game.GameTests.test_double_box) ... ok
+test_duplicate (test_game.GameTests.test_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.076s
+
+OK

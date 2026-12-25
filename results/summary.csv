@@ -1,0 +1,5 @@
+heuristic,name,games,wins,losses,draws,win_percent,win_loss_ratio,mean_boxes
+H1,Score only,300,137,163,0,45.67,0.8405,4.367
+H2,Safe moves,300,107,193,0,35.67,0.5544,3.877
+H3,Capture / risk,300,178,122,0,59.33,1.459,4.833
+H4,Combined,300,178,122,0,59.33,1.459,4.923

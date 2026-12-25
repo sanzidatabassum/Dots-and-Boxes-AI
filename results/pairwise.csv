@@ -1,0 +1,7 @@
+heuristic_a,heuristic_b,games,a_wins,b_wins,draws
+H1,H2,100,52,48,0
+H1,H3,100,40,60,0
+H1,H4,100,45,55,0
+H2,H3,100,33,67,0
+H2,H4,100,26,74,0
+H3,H4,100,51,49,0

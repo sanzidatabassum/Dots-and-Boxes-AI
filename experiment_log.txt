@@ -1,0 +1,7 @@
+H1 vs H2: 52–48 (draws 0)
+H1 vs H3: 40–60 (draws 0)
+H1 vs H4: 45–55 (draws 0)
+H2 vs H3: 33–67 (draws 0)
+H2 vs H4: 26–74 (draws 0)
+H3 vs H4: 51–49 (draws 0)
+Results saved to /mnt/data/Dots_and_Boxes/results
